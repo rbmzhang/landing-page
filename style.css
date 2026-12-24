@@ -1,0 +1,36 @@
+body {
+    font-style: Roboto;
+}
+
+button {
+    background-color: #3882F6;
+    color: white;
+}
+
+.header,
+.hero,
+.footer {
+    background-color: #1F2937;
+    color: white;
+}
+
+.container-big {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px; 
+}
+
+.container-small {
+    background-color: #3882F6;
+    display: flex;
+    justify-content: center;
+    height: 100px;
+}
+
+.footer {
+    display:  flex;
+    justify-content: center;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
